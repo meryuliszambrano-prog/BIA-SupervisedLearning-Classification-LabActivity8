@@ -30,8 +30,8 @@ Build a Machine Learning model that predicts whether a patient has diabetes from
 | Grid Search best k | 25 (CV score 77.2 %, test accuracy 74.2 %) |
 
 ## Files
-- `Lesson_8_lab_sML_classification.ipynb`: notebook with code and outputs
-- `Lesson_8_lab_sML_classification.pdf`: notebook exported to PDF with outputs
+- `Lesson_8_lab_sML_classification_Meryulis.ipynb`: notebook with code and outputs
+- `Lesson_8_lab_sML_classification_Meryulis.pdf`: notebook exported to PDF with outputs
 - `diabetes.csv`: dataset
 
 ## Tools

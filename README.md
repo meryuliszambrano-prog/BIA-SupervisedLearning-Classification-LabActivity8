@@ -1,10 +1,10 @@
 # BIA Lab 8 – Supervised Learning: Classification
 
-**Student:** Meryulis Zambrano
-**Program:** Diploma in Business Intelligence Analyst (BIA) – Willis College
-**Course:** Introduction to AI – Lesson 8: Supervised Learning – Classification
-**Assignment:** Lab Activity 8
-
+- **Student:** Meryulis Zambrano  
+- **Program:** Diploma in Business Intelligence Analyst (BIA) – Willis College  
+- **Course:** Introduction to AI – Lesson 8: Supervised Learning – Classification  
+- **Assignment:** Lab Activity 8
+  
 ## Objective
 Build a Machine Learning model that predicts whether a patient has diabetes from a health dataset (`diabetes.csv`). This is a binary classification problem (Outcome: 1 = diabetic, 0 = non-diabetic).
 
